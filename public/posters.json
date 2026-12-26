@@ -1,0 +1,15 @@
+{
+  "_help": "Add one entry to 'posters' per open NFO, copying the shape of '_example'. 'type' is mf or sif. 'closes' is YYYY-MM-DD; the poster disappears automatically after that date. Use 'image' for an AMC-approved poster (upload it to the posters/ folder and write posters/file-name.jpg), or leave 'image' out and fill 'ribbon', 'sub' and 'facts' to use the site's own poster design. Entries outside 'posters' are ignored.",
+  "_example": {
+    "type": "mf",
+    "title": "XYZ Flexi Cap Fund",
+    "image": "posters/xyz-flexi-cap.jpg",
+    "ribbon": "Mutual Fund NFO",
+    "sub": "An open-ended dynamic equity scheme investing across large, mid and small caps.",
+    "facts": [["NFO opens", "15 Jan 2027"], ["NFO closes", "29 Jan 2027"], ["Min. lump sum", "₹5,000"], ["Min. SIP", "₹500/month"]],
+    "closes": "2027-01-29",
+    "cta": "I'm interested",
+    "fine": "Riskometer: Very High. Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Distributed by AD Capital, AMFI ARN-126536."
+  },
+  "posters": []
+}
